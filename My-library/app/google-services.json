@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "517323882885",
+    "project_id": "my-libary2",
+    "storage_bucket": "my-libary2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:517323882885:android:b25409ad1472fd696544ec",
+        "android_client_info": {
+          "package_name": "com.example.mylibary"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0D2ImMgko02ljP3GK8KuFhmKAxaALi1Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:517323882885:android:57802a0e34d75a706544ec",
+        "android_client_info": {
+          "package_name": "com.example.mylibrary"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0D2ImMgko02ljP3GK8KuFhmKAxaALi1Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
